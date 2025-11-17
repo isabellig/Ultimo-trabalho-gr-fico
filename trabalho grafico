@@ -1,0 +1,51 @@
+import matplotlib.pyplot as plt
+
+# Dados
+charts = [
+    ("Ambiente de trabalho", ["Escritório", "Empresa própria", "Hospital/Clínica"], [35, 30, 35]),
+    ("Conhece suas habilidades", ["Sim", "Não"], [65, 35]),
+    ("Sentimento sobre o futuro profissional", ["Confiante", "Perdido(a)", "Ansioso(a)", "Com medo"], [10, 30, 55, 5]),
+    ("O que influencia sua escolha profissional", ["Salário", "Estabilidade", "Realização profissional", "Os três"], [20, 20, 55, 5]),
+    ("Autoconhecimento para escolher profissão", ["Sim", "Talvez", "Não"], [45, 35, 20]),
+]
+
+# Gerar e mostrar os gráficos
+for title, labels, sizes in charts:
+    plt.figure(figsize=(6, 6))
+    plt.pie(sizes, labels=labels, autopct="%1.0f%%")
+    plt.title(title)
+    plt.show()
+
+# Análise completa
+analysis = """
+ANÁLISE COMPLETA DOS GRÁFICOS
+
+1. Ambiente de trabalho:
+   Os resultados mostram um equilíbrio interessante entre o desejo de trabalhar em 
+   Escritório (35%) e Hospital/Clínica (35%), enquanto 30% preferem ter sua própria empresa.
+   Isso indica dois perfis dominantes: um mais tradicional e outro mais ligado à área da saúde.
+
+2. Conhecimento das próprias habilidades:
+   A maioria (65%) afirma conhecer bem seus pontos fortes, mas 35% ainda não possuem essa clareza.
+   Isso sugere que parte do grupo precisa de mais autoconhecimento antes de definir carreiras.
+
+3. Sentimento sobre o futuro profissional:
+   A ansiedade domina (55%), seguida por pessoas que se sentem perdidas (30%).
+   Apenas 10% se sentem confiantes. Isso revela um cenário de insegurança e incerteza geral.
+
+4. Influência na escolha profissional:
+   A realização profissional é o fator mais importante (55%), superando salário e estabilidade.
+   Apenas 5% consideram todos os fatores igualmente relevantes. 
+   Isso mostra uma busca por propósito e identificação com a profissão.
+
+5. Autoconhecimento para escolha da profissão:
+   45% acreditam que já se conhecem o suficiente, 35% têm dúvida e 20% afirmam que não.
+   O grupo ainda está em fase de descoberta, e muitos precisam de orientação profissional.
+
+CONCLUSÃO GERAL:
+Os dados revelam um grupo que busca realização e propósito, mas que também sente insegurança 
+e ansiedade em relação ao futuro. Apesar de muitos se conhecerem relativamente bem, ainda há 
+uma necessidade forte de orientação, exploração de carreira e fortalecimento da confiança pessoal.
+"""
+
+print(analysis)
